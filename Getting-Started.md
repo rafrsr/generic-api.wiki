@@ -1,4 +1,4 @@
-Implementing a API to connect to http://jsonplaceholder.typicode.com and get the list of posts.
+As a demostration implement an API to connect to http://jsonplaceholder.typicode.com and get the list of posts.
 
 ### Creating the API implementation
 
