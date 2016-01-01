@@ -35,3 +35,5 @@ $request = ApiRequestBuilder::create()
 $service = new GenericApiService($request);
 $response = $api->process($service);
 ````
+
+> Note: Generic classes are recommended only for scaffolding or simple tests. Never use in real services that can be extended later.
