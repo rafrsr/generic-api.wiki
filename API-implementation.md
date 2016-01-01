@@ -87,7 +87,7 @@ class JsonPlaceHolderAPI extends GenericApi
 
 ````
 
-### Usage of the new JsonPlaceHolderAPI implementation
+### Usage of the new JsonPlaceHolderAPI
 
 ````php
 $api = new JsonPlaceHolderAPI();
