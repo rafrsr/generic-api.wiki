@@ -17,6 +17,6 @@ GenericApi is solution to keep things organized and follow a similar pattern for
 1. [Install composer](https://getcomposer.org/download/)
 2. Execute: `composer require toplib/generic-api`
 
-## Your first API implementation
+## Usage
 
-[API-implementation](https://github.com/toplib/generic-api/wiki/API-implementation)
+[Getting Started](https://github.com/toplib/generic-api/wiki/Getting-Started)
