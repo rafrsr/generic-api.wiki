@@ -83,7 +83,7 @@ class JsonPlaceHolderAPI extends GenericApi
 
 > Note that is not required the use of json_decode, this is done automatically and the `process()` method now return a array of `Post` objects.
 
-Now obtain a array of objects instead of arrays
+Now the response contains an array of objects instead of arrays
 
 ````php
 $api = new JsonPlaceHolderAPI();
