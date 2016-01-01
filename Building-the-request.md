@@ -1,7 +1,5 @@
 Each service has a method called buildRequest and receive a ApiRequestBuilder instance as a first argument. This object is used to create a request that will be send to a remote server.
 
-## Building the request
-
 #### withMethod 
 
 When creating a request, you are expected to provide the HTTP method you wish to perform. You can specify any method you'd like, including a custom method that might not be part of RFC 7231 (like "MOVE").
