@@ -10,7 +10,7 @@ $request = ApiRequestBuilder::create()
 $service = new GenericApiService($request);
 $response = $api->process($service);
 ````
-Mock the response is possible too with generic classes. In these cases a generic mock is created using a callable function and GenericMock instance.
+Mock the response is possible too with generic classes. In these cases a generic mock is created using a closure and GenericMock instance.
 
 ````php
 $api = new GenericApi(ApiInterface::MODE_MOCK);
