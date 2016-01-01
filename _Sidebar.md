@@ -1,6 +1,6 @@
 * [Home](https://github.com/toplib/generic-api/wiki)
 * [Getting Started](https://github.com/toplib/generic-api/wiki/Getting-Started)
-* [Building the request](https://github.com/toplib/generic-api/wiki/Getting-Startedhttps://github.com/toplib/generic-api/wiki/Building-the-request)
+* [Building the request](https://github.com/toplib/generic-api/wiki/Building-the-request)
 * [Validation](https://github.com/toplib/generic-api/wiki/Data-validation)
 * [Serialization](https://github.com/toplib/generic-api/wiki/Serialization)
 * [Mocks](https://github.com/toplib/generic-api/wiki/Mocking-a-service)
