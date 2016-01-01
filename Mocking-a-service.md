@@ -41,10 +41,6 @@ class GetPostsMock implements ApiMockInterface
 ### Defining the mock when build the request
 
 ````php
-$requestBuilder->withMock('JsonPlaceHolderAPI\Mock\GetPostsMock');
-
-//or, with php > 5.5
-
 $requestBuilder->withMock(GetPostsMock::class);
 ````
 
