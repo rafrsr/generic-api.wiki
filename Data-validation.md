@@ -28,7 +28,7 @@ class DeletePost implements ApiServiceInterface
     {
         $requestBuilder
             ->withMethod('DELETE')
-            ->withUri(sprintf('http://jsonplaceholder.typicode.com/posts/%s', [$this->id]));
+            ->withUri(sprintf('http://jsonplaceholder.typicode.com/posts/%s', $this->id));
     }
 }
 ````
