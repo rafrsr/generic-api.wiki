@@ -19,4 +19,4 @@ GenericApi is solution to keep things organized and follow a similar pattern for
 
 ## Usage
 
-[Getting Started](/generic-api/wiki/Getting-Started)
+[Getting Started](/toplib/generic-api/wiki/Getting-Started)
