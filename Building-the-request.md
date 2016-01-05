@@ -59,7 +59,7 @@ Class to emulate response, string with class name or instance of `\Toplib\Generi
 ````php
 $requestBuilder->withMock(GetPostsMock::class);
 ````
-More info about [mocks](https://github.com/toplib/generic-api/wiki/Mocking-a-service)
+More info about [mocks](/toplib/generic-api/wiki/Mocking-a-service)
 
 #### Options
 
