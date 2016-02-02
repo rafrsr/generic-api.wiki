@@ -4,9 +4,9 @@ Can validate a service data before send the request to a remote server using sym
 namespace JsonPlaceHolderAPI\Service\DeletePost;
 
 use Symfony\Component\Validator\Constraints as Assert;
-use Toplib\GenericApi\ApiInterface;
-use Toplib\GenericApi\ApiRequestBuilder;
-use Toplib\GenericApi\ApiServiceInterface;
+use Rafrsr\GenericApi\ApiInterface;
+use Rafrsr\GenericApi\ApiRequestBuilder;
+use Rafrsr\GenericApi\ApiServiceInterface;
 
 class DeletePost implements ApiServiceInterface
 {

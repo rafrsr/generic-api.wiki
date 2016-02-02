@@ -8,7 +8,7 @@ namespace JsonPlaceHolderAPI\Mock
 
 use GuzzleHttp\Psr7\Response;
 use Psr\Http\Message\RequestInterface;
-use Toplib\GenericApi\ApiMockInterface;
+use Rafrsr\GenericApi\ApiMockInterface;
 
 class GetPostsMock implements ApiMockInterface
 {

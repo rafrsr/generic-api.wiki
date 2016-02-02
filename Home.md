@@ -15,8 +15,8 @@ GenericApi is solution to keep things organized and follow a similar pattern for
 ## Installation
 
 1. [Install composer](https://getcomposer.org/download/)
-2. Execute: `composer require toplib/generic-api`
+2. Execute: `composer require rafrsr/generic-api`
 
 ## Usage
 
-[Getting Started](/toplib/generic-api/wiki/Getting-Started)
+[Getting Started](/rafrsr/generic-api/wiki/Getting-Started)

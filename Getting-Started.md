@@ -7,8 +7,8 @@ Firstly create a empty class for your API that extends of GenericApi class. Some
 ````php
 namespace JsonPlaceHolderAPI
 
-use Toplib\GenericApi\GenericApi;
-use Toplib\SampleApi\Services\PostsServices;
+use Rafrsr\GenericApi\GenericApi;
+use Rafrsr\SampleApi\Services\PostsServices;
 
 class JsonPlaceHolderAPI extends GenericApi
 {
@@ -26,9 +26,9 @@ Each service must implements `ApiServiceInterface`.
 ```php
 namespace JsonPlaceHolderAPI\Service
 
-use Toplib\GenericApi\ApiInterface;
-use Toplib\GenericApi\ApiRequestBuilder;
-use Toplib\GenericApi\ApiServiceInterface;
+use Rafrsr\GenericApi\ApiInterface;
+use Rafrsr\GenericApi\ApiRequestBuilder;
+use Rafrsr\GenericApi\ApiServiceInterface;
 
 class GetPosts implements ApiServiceInterface
 {
@@ -66,7 +66,7 @@ This is the user/developer end-point to use the api.
 ````php
 namespace JsonPlaceHolderAPI
 
-use Toplib\GenericApi\GenericApi;
+use Rafrsr\GenericApi\GenericApi;
 use JsonPlaceHolderAPI\Service\GetPosts;
 
 class JsonPlaceHolderAPI extends GenericApi
@@ -75,7 +75,7 @@ class JsonPlaceHolderAPI extends GenericApi
      * @param $id
      *
      * @return array
-     * @throws \Toplib\GenericApi\Exception\ApiException
+     * @throws \Rafrsr\GenericApi\Exception\ApiException
      */
     public function getPost($id)
     {

@@ -46,9 +46,9 @@ class Post
 ```php
 namespace JsonPlaceHolderAPI\Service
 
-use Toplib\GenericApi\ApiInterface;
-use Toplib\GenericApi\ApiRequestBuilder;
-use Toplib\GenericApi\ApiServiceInterface;
+use Rafrsr\GenericApi\ApiInterface;
+use Rafrsr\GenericApi\ApiRequestBuilder;
+use Rafrsr\GenericApi\ApiServiceInterface;
 
 class GetPosts implements ApiServiceInterface
 {
@@ -72,7 +72,7 @@ class JsonPlaceHolderAPI extends GenericApi
      * @param $id
      *
      * @return array|Post[]
-     * @throws \Toplib\GenericApi\Exception\ApiException
+     * @throws \Rafrsr\GenericApi\Exception\ApiException
      */
     public function getPost($id)
     {

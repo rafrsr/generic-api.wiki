@@ -54,12 +54,12 @@ $requestBuilder->withProtocol('1.1');
 
 #### withMock
 
-Class to emulate response, string with class name or instance of `\Toplib\GenericApi\ApiMockInterface`
+Class to emulate response, string with class name or instance of `Rafrsr\GenericApi\ApiMockInterface`
 
 ````php
 $requestBuilder->withMock(GetPostsMock::class);
 ````
-More info about [mocks](/toplib/generic-api/wiki/Mocking-a-service)
+More info about [mocks](/rafrsr/generic-api/wiki/Mocking-a-service)
 
 #### Options
 
